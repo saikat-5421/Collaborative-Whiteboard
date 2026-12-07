@@ -1,4 +1,5 @@
 <img width="1576" height="800" alt="image" src="https://github.com/user-attachments/assets/eae49e9d-4a9c-4304-bd17-1ba1bdd7bd33" />
+
 Collaborative Whiteboard
 A real-time whiteboard where several people draw on the same canvas at once. Strokes and shapes sync instantly, each user's cursor is visible to the others, and boards are saved on the server so they survive restarts.
 Built with React, Yjs (a CRDT library), and a WebSocket server.
@@ -11,6 +12,14 @@ Per-user undo that doesn't revert other people's changes
 Named rooms, shareable by link
 Board state saved to disk and restored on reconnect or restart
 Offline drawing that syncs when the connection returns
+
+
+
+https://github.com/user-attachments/assets/d59bef37-9bb9-4036-a175-f6b90ee83fd0
+
+
+
+
 Architecture
 ```mermaid
 flowchart LR
