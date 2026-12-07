@@ -1,0 +1,78 @@
+ CSS
+* {
+  box-sizing: border-box;
+}
+ 
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+ 
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+ 
+.toolbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 8px 12px;
+  border-bottom: 1px solid #e5e7eb;
+  background: #ffffff;
+}
+ 
+.toolbar button {
+  padding: 6px 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background: #ffffff;
+  cursor: pointer;
+}
+ 
+.toolbar button.active {
+  border-color: #111827;
+  box-shadow: inset 0 0 0 1px #111827;
+}
+ 
+.swatch {
+  width: 28px;
+  height: 28px;
+  padding: 0 !important;
+  border-radius: 50% !important;
+  border: 2px solid transparent !important;
+}
+ 
+.swatch.active {
+  border-color: #ffffff !important;
+  box-shadow: 0 0 0 2px #111827 !important;
+}
+ 
+.board-wrap {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  background: #fafafa;
+  overflow: hidden;
+}
+ 
+.board {
+  position: absolute;
+  top: 0;
+  left: 0;
+  cursor: crosshair;
+  /* Stops the browser from scrolling or zooming while drawing with touch or pen. */
+  touch-action: none;
+}
+ 
+.divider {
+  width: 1px;
+  height: 24px;
+  background: #e5e7eb;
+  margin: 0 4px;
+}
