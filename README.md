@@ -1,3 +1,4 @@
+<img width="1576" height="800" alt="image" src="https://github.com/user-attachments/assets/eae49e9d-4a9c-4304-bd17-1ba1bdd7bd33" />
 Collaborative Whiteboard
 A real-time whiteboard where several people draw on the same canvas at once. Strokes and shapes sync instantly, each user's cursor is visible to the others, and boards are saved on the server so they survive restarts.
 Built with React, Yjs (a CRDT library), and a WebSocket server.
